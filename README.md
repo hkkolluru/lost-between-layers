@@ -1,9 +1,9 @@
-# Lost Between Layers: Replication Package
+# Replication Package: Where Compliance Guarantees Break When Language Models Read the Factory
 
 This package contains the code, data and stored results for the paper
 
 > Hemanth Kumar Kolluru, Spurthi Tallam, Akshat Vinodchandra Patel, Abhijeet Manohar and Tejaswini Kolluru.
-> *Lost Between Layers: Where Runtime Guarantees Break When Language Models Read the Factory.*
+> *Where Compliance Guarantees Break When Language Models Read the Factory.*
 
 The paper asks what a release gate can guarantee when a language model turns supplier, maintenance
 and capacity notices into the state that a production planner optimizes over. It states the
@@ -126,7 +126,7 @@ MIT. See `LICENSE`.
 ```bibtex
 @unpublished{lostbetweenlayers2027,
   author = {Kolluru, Hemanth Kumar and Tallam, Spurthi and Patel, Akshat Vinodchandra and Manohar, Abhijeet and Kolluru, Tejaswini},
-  title = {Lost Between Layers: Where Runtime Guarantees Break When Language Models Read the Factory},
+  title  = {Where Compliance Guarantees Break When Language Models Read the Factory},
   note  = {Manuscript under review},
   year  = {2026}
 }

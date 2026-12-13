@@ -6,7 +6,7 @@
  "sha256": {
   ".gitignore": "b4de5efb83d8fc168e176c1d258d5c7d36798153f8c1cb9ec1de04d26734c424",
   "LICENSE": "3de15380b13b2eaca3dcec1514320907aea10c0794573ad880cb609f0b602bd2",
-  "README.md": "fec2962023a5667740165e808f18ef1377c7235b60fae1eb4dc27fc9f17cd02f",
+  "README.md": "2252175a175a8dca76140cdf52ec44f7f805218c0b6a562b6544ce5df78e8044",
   "configs/e1.yaml": "405a5f3afbb6b7d32ce24b0feedddfc31b9f68551bce6d293396d50e1537d750",
   "configs/e1v2.yaml": "989deb338ef91429ec0c4734feadf4df253e37340e8b99107cad7f52bc70d1d8",
   "configs/e1v3.yaml": "3a656702701b4c676f0a6315d72eda58670db3bd74aacee02dd8c373c72b3438",
@@ -516,5 +516,5 @@
   "tools/reproduce.py": "d8d79686016c65b30acce50eb58f75338ef559c27a26f357d3496062c413c972",
   "uv.lock": "25cfa0e62f6ad20b2e9f7a0fea2895e70b1678d0bb4bcddaa01d52fbeade2304"
  },
- "note": "Replication package for 'Lost Between Layers'. Based on the package built from revision 0cad19d, with the rerun that showed the models the output schema (code and results from the source revision) added."
+ "note": "Replication package for 'Where Compliance Guarantees Break When Language Models Read the Factory'. Based on the package built from revision 0cad19d, with the rerun that showed the models the output schema (code and results from the source revision) added."
 }
